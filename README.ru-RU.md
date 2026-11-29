@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/frolovlife/frolovlife/refs/heads/main/assets/projects/midnight-obs-theme/social-preview_midnight-obs-theme.png">
 
-<p align="center"><a href="https://github.com/frolovlife/midnight-obs-theme#midnight-theme-for-obs-studio">English</a> · <b>Русский</b></p>
+<p align="center"><a href="https://github.com/frolovlife/midnight-obs-theme#midnight-theme-for-obs-studio">🇺🇸 English</a> · <b>🇷🇺 Русский</b></p>
 
 ---
 
